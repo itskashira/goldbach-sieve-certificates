@@ -1,0 +1,4 @@
+* text=auto eol=lf
+proofs/RangeProof.lean linguist-generated=true
+proofs/CubeRun*.lean linguist-generated=true
+proofs/CubeCover.lean linguist-generated=true

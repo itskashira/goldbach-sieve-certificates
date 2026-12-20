@@ -1,0 +1,14 @@
+.lake/
+.ruff_cache/
+__pycache__/
+*.py[cod]
+*.olean
+*.olean.*
+*.ilean
+*.trace
+*.log
+.venv/
+venv/
+.vscode/
+.idea/
+proofs/PilotRange.lean

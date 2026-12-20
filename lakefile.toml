@@ -1,0 +1,12 @@
+name = "GoldbachSieveCertificates"
+defaultTargets = ["Example6296"]
+
+[[require]]
+name = "mathlib"
+git = "https://github.com/leanprover-community/mathlib4"
+rev = "fc4f59e577feb1a4956671bc04ac18aaaf8cd842"
+
+[[lean_lib]]
+name = "Example6296"
+srcDir = "proofs"
+moreLeanArgs = ["-s", "65536"]

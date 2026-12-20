@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: "Please credit itskashira and cite the original repository when using this work."
+type: software
+title: "Finite Goldbach certificates and sieve experiments"
+authors:
+  - name: "itskashira"
+    website: "https://github.com/itskashira"
+date-released: "2026-12-20"
+url: "https://github.com/itskashira/goldbach-sieve-certificates"
+repository-code: "https://github.com/itskashira/goldbach-sieve-certificates"
+license: MIT

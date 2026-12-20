@@ -6,7 +6,9 @@
 
 **范围止于 10,000,000。** 这里的有限结论不依赖 GRH。一般判据仍需要对每个目标证明计数为正。哥德巴赫猜想和筛法的奇偶性障碍仍未解决。
 
-> 如果你使用了本仓库的研究成果、证明、代码或数据，请注明作者 [itskashira](https://github.com/itskashira)，并附上[原仓库链接](https://github.com/itskashira/goldbach-sieve-certificates)作为出处。
+> 如果你使用了本仓库的研究成果、证明、代码或数据，请注明作者 [itskashira](https://github.com/itskashira)，并附上[原仓库链接](https://github.com/itskashira/goldbach-sieve-certificates)作为出处。可直接使用[引用信息](CITATION.cff)。
+
+本项目的原创代码、Lean 证明、证书数据和文档采用 [MIT 许可证](LICENSE)，允许使用、修改、再发布和商用。所有副本或实质性部分须保留版权声明（含作者和原仓库网址）及许可声明。随附完整的 `LICENSE` 文件即可保留这些声明。
 
 ## 已检查的结论
 

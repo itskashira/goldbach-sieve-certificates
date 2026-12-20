@@ -4,7 +4,9 @@
 
 This repository contains Lean 4 proofs for explicit finite intervals and Python checks that reproduce the computations. The proofs use no Riemann hypothesis. The upper limit is **10,000,000**. The binary Goldbach conjecture and the sieve parity problem remain open here.
 
-> If you use any results, proofs, code or data from this project, please credit [itskashira](https://github.com/itskashira) and cite the [original repository](https://github.com/itskashira/goldbach-sieve-certificates).
+> If you use any results, proofs, code or data from this project, please credit [itskashira](https://github.com/itskashira) and cite the [original repository](https://github.com/itskashira/goldbach-sieve-certificates). See the [citation metadata](../CITATION.cff).
+
+The project's original code, Lean proofs, certificate data and documentation are available under the [MIT License](../LICENSE). You may use, modify and redistribute them, including commercially. All copies or substantial portions must retain the copyright notice (including the author and repository URL) and the permission notice. You can do this by including the complete `LICENSE` file.
 
 ## What is certified?
 

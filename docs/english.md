@@ -4,6 +4,8 @@
 
 This repository contains Lean 4 proofs for explicit finite intervals and Python checks that reproduce the computations. The proofs use no Riemann hypothesis. The upper limit is **10,000,000**. The binary Goldbach conjecture and the sieve parity problem remain open here.
 
+> If you use any results, proofs, code or data from this project, please credit [itskashira](https://github.com/itskashira) and cite the [original repository](https://github.com/itskashira/goldbach-sieve-certificates).
+
 ## What is certified?
 
 For even $N$, a strict pair means two primes $p<q$ with $p+q=N$. Each strict pair is counted once.
